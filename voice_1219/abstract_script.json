@@ -1,0 +1,242 @@
+{
+ "records": {
+  "MEIMAO-001": [
+   {
+    "zh": "MEIMAO-A 是一家把精力集中在 Windows 桌面工具上的小型技术组织，公开作品覆盖文件夹访问保护、定时关机与系统工具等本地需求。",
+    "en": "Mei Mao A is a small technical organization focused on Windows desktop tools. Its public work covers local needs such as folder access protection, scheduled shutdown, and system utilities."
+   },
+   {
+    "zh": "与追求功能数量的团队不同，它更愿意把单个工具拆到可以长期维护的程度：权限、恢复与失效后果分别处理，并在说明里主动写明能力的边界。",
+    "en": "Unlike teams that chase feature counts, it prefers to break each tool down to a level that can be maintained for the long term. Permissions, recovery, and failure consequences are handled separately, and the boundaries of its capabilities are stated openly in the documentation."
+   },
+   {
+    "zh": "理解这家组织，需要同时阅读它公开的代码、文档，以及它在设计上刻意放弃的部分。",
+    "en": "To understand this organization, one must read its public code, its documentation, and also the parts it deliberately chose not to build."
+   }
+  ],
+  "MEIMAO-002": [
+   {
+    "zh": "MEIMAOA 是组织 MEIMAO-A 的主要开发者。个人账户自 2026 年 2 月起公开，名下十余个仓库横跨 C#/.NET、Unity 与团结引擎、Python，既有正式产品也有大量实验。",
+    "en": "Mei Mao A is the lead developer of the organization Mei Mao A. The personal account has been public since February twenty twenty-six, with more than ten repositories spanning C sharp and dot net, Unity and Tuanjie Engine, and Python, covering both official products and many experiments."
+   },
+   {
+    "zh": "与组织账户只保留少数正式条目不同，个人账户更像一张工作台：游戏、启动器、系统工具与一次性实验并排放置，其中若干项目后来被收编进组织产品线。",
+    "en": "Unlike the organization account, which keeps only a few official entries, the personal account is more like a workbench, where games, launchers, system tools, and one-off experiments sit side by side. Several of these projects were later adopted into the organization's product line."
+   }
+  ],
+  "MEIMAO-003": [
+   {
+    "zh": "MMA131845（LUMU）于 2026 年 10 月加入，分工在游戏与启动器方向。",
+    "en": "Lumu, also known as M M A one three one eight four five, joined in October twenty twenty-six, working on games and launchers."
+   },
+   {
+    "zh": "公开资料只有两条：个人主页仓库与 SnakeLauncherWPF；主页列出的作品还包括 SnakeGame（Unity/团结引擎，五种贪吃蛇模式加明日方舟式 3D 塔防）、Python 版多模式贪吃蛇与一个简易关机定时器。",
+    "en": "There are only two public records: the personal profile repository and Snake Launcher W P F. The profile also lists Snake Game, built with Unity and Tuanjie Engine, with five snake modes and an Arknights style three D tower defense, a multi-mode snake game in Python, and a simple shutdown timer."
+   },
+   {
+    "zh": "其代码风格偏重可玩性与工程完整度，与组织主线的安全工具形成互补。",
+    "en": "The coding style emphasizes playability and engineering completeness, complementing the organization's main line of security tools."
+   },
+   {
+    "zh": "本档案记录成员身份、协作分工与仓库清单，按 RESTRICTED 级别管理，仅最高权限账户可读。",
+    "en": "This archive records member identity, collaboration roles, and the repository list. It is managed at the restricted level and can be read only by the highest authority account."
+   }
+  ],
+  "MEIMAO-004": [
+   {
+    "zh": "FolderGuard 是组织 MEIMAO-A 的旗舰产品，用 WinUI 3 实现的文件夹访问保护。",
+    "en": "Folder Guard is the flagship product of the organization Mei Mao A, a folder access protection tool built with Win U I three."
+   },
+   {
+    "zh": "它把「打开文件夹」变成一次验证：受保护目录及其任意子目录被打开时，每块显示器会铺满亚克力模糊遮罩，只有输入正确密码才解除当前资源管理器窗口的锁。",
+    "en": "It turns opening a folder into a verification step. When a protected directory or any of its subdirectories is opened, every monitor is covered by an acrylic blur mask, and only the correct password releases the lock on the current file explorer window."
+   },
+   {
+    "zh": "产品定位写得很清楚——它是界面层访问限制，不是文件加密，README 用一整节说明这条边界。",
+    "en": "Its positioning is clear: it is a user interface level access restriction, not file encryption. The readme devotes a full section to explaining this boundary."
+   }
+  ],
+  "MEIMAO-005": [
+   {
+    "zh": "ShutdownTimer（时序）是另一条主线：一个以定时关机为起点、逐渐长成系统工具箱的 WinUI 3 应用。",
+    "en": "Shutdown Timer, also called Sequence, is another main line: a Win U I three application that began as a scheduled shutdown tool and gradually grew into a system toolbox."
+   },
+   {
+    "zh": "除了定时关机、重启、休眠与锁定，它还接管启动项、软件管控、网络、系统监控、清理优化与教室工具，并与 FolderGuard 通过守护进程联动。",
+    "en": "Beyond scheduled shutdown, restart, sleep, and lock, it also manages startup items, software control, networking, system monitoring, cleaning and optimization, and classroom tools, and it works together with Folder Guard through a daemon process."
+   },
+   {
+    "zh": "版本号的推进速度说明了它的定位——先解决一个小问题，再把周边问题一并收进来。",
+    "en": "The pace of its version numbers explains its positioning: first solve one small problem, then bring the surrounding problems in as well."
+   }
+  ],
+  "MEIMAO-006": [
+   {
+    "zh": "SysKit 是面向专业用户的 Windows 系统工具箱，用 WPF 复刻 WinUI 风格，目标是把「修电脑要用的一堆小工具」收进一个窗口。",
+    "en": "Sys Kit is a Windows system toolbox for professional users. It recreates the Win U I style with W P F, aiming to gather the many small tools needed for computer repair into a single window."
+   },
+   {
+    "zh": "它覆盖硬件信息、性能监控、进程与启动项、服务、系统维护、网络诊断、显示与投影、电源，并提供图吧工具箱的调用入口。",
+    "en": "It covers hardware information, performance monitoring, processes and startup items, services, system maintenance, network diagnostics, display and projection, and power, and it also provides an entry to launch the Tu Ba toolbox."
+   },
+   {
+    "zh": "最特别的一条设计是兼容 Windows 7 SP1，这在 2026 年的新项目里已经少见。",
+    "en": "Its most unusual design choice is compatibility with Windows seven service pack one, which is rare among new projects in twenty twenty-six."
+   }
+  ],
+  "MEIMAO-007": [
+   {
+    "zh": "python-toolbox 是产品线里唯一的 Python 项目，也是最小的一项：一个基于 customtkinter 的桌面工具箱，把日常零碎操作集中成四个模块。",
+    "en": "Python Toolbox is the only Python project in the product line and the smallest one: a desktop toolbox built on custom tkinter that gathers everyday small tasks into four modules."
+   },
+   {
+    "zh": "它没有宏大的定位，作用更像一把随身小刀——裁图、生成二维码、转格式、截屏，都是写产品文档时顺手要用的动作。",
+    "en": "It has no grand positioning and works more like a pocket knife. Cropping images, generating Q R codes, converting formats, and taking screenshots are all small actions you reach for while writing product documentation."
+   }
+  ],
+  "MEIMAO-008": [
+   {
+    "zh": "FileProtectorGUI 是组织内部的破坏性测试程序，从未对外发布，README 第一行就要求不要运行、不要传播。",
+    "en": "File Protector G U I is an internal destructive test program of the organization. It has never been released publicly, and the first line of its readme asks you not to run it and not to distribute it."
+   },
+   {
+    "zh": "它不保护任何东西，只负责尽快毁掉一台机器：启动时用 diskpart 把全部固定盘与可移动盘下线，随后遍历 C:\\Users 下每个账户的桌面、下载、文档、图片、音乐与视频目录，把 30 类常见扩展名文件的前 512 字节用密码学随机数覆写。",
+    "en": "It protects nothing and exists only to destroy a machine as quickly as possible. On startup, it takes all fixed and removable disks offline with disk part, then walks the desktop, downloads, documents, pictures, music, and video folders of every account under C colon backslash users, overwriting the first five hundred twelve bytes of thirty common file types, including office documents, images, audio and video, archives, source code, databases, and mail stores, with cryptographic random numbers."
+   },
+   {
+    "zh": "它不是加密——没有密钥，被覆盖的内容无法恢复。",
+    "en": "This is not encryption. There is no key, and overwritten content cannot be recovered."
+   },
+   {
+    "zh": "界面是 WinForms 双栏窗口：左边三小时倒计时与竖向进度条，右边每三十分钟翻倍的「赎金」金额与密码框。",
+    "en": "The interface is a two-column Win Forms window: a three-hour countdown and a vertical progress bar on the left, and a ransom amount that doubles every thirty minutes plus a password box on the right."
+   },
+   {
+    "zh": "这些全是表演：解锁密码硬编码为单个字符 0，即使输入正确也只把磁盘重新上线，并弹窗承认文件已被永久销毁；输错密码会让倒计时加速，累计十次再扣一小时。",
+    "en": "All of this is theater. The unlock password is hard-coded as the single character zero. Even a correct entry only brings the disks back online and shows a dialog admitting that the files have been permanently destroyed. Wrong passwords speed up the countdown, and ten wrong attempts deduct another hour."
+   },
+   {
+    "zh": "倒计时归零后弹出 GameOver 窗口，对每个可写卷执行 format /q，再把 \\\\.\\PhysicalDrive0 的前 512 字节清零（失败则退回 diskpart clean），五秒后强制重启。",
+    "en": "When the countdown reaches zero, a game over window appears. It runs format slash q on every writable volume, then zeroes the first five hundred twelve bytes of physical drive zero, falling back to disk part clean if that fails, and forces a restart after five seconds."
+   },
+   {
+    "zh": "为抵抗中断，它安装低级键盘钩子，并改写注册表禁用任务管理器、锁定工作站、禁止修改密码并隐藏快速用户切换。",
+    "en": "To resist interruption, it installs a low-level keyboard hook and edits the registry to disable Task Manager, lock the workstation, block password changes, and hide fast user switching."
+   },
+   {
+    "zh": "该存档仅作为行为分析与检测规则样本保留，禁止下载、禁止执行。",
+    "en": "This archive is kept only as a sample for behavior analysis and detection rules. Downloading and execution are prohibited."
+   }
+  ],
+  "MEIMAO-009": [
+   {
+    "zh": "程序部门是 MEIMAO-A 的核心开发部门，负责组织全部产品的架构设计、代码实现与发布维护。工作范围覆盖 C#/.NET、WinUI 3、WPF、Unity 与团结引擎、Python，并按统一准则处理权限、恢复与失效后果。",
+    "en": "The engineering department is the core development team of Mei Mao A, responsible for architecture, implementation, and release maintenance of all products. Its work spans C sharp and dot net, Win U I three, W P F, Unity and Tuanjie Engine, and Python, with permissions, recovery, and failure consequences handled under one shared standard."
+   },
+   {
+    "zh": "该部门坚持把可长期维护作为功能取舍的前提，并将能力边界完整写入说明文档；从安全工具到游戏与启动器，组织的公开作品均由程序部门交付。",
+    "en": "The department treats long-term maintainability as the precondition for any feature and documents every capability boundary in full. From security tools to games and launchers, every public work of the organization is delivered by engineering."
+   }
+  ],
+  "MEIMAO-010": [
+   {
+    "zh": "美术部门负责 MEIMAO-A 全部产品的界面与视觉呈现，包括纸感配色体系、亚克力模糊遮罩、3D 档案阵列、启动动画与版式留白。",
+    "en": "The art department owns the interface and visual presentation of every Mei Mao A product, including the paper-like palette, acrylic blur masks, the three D archive array, the opening animation, and typographic whitespace."
+   },
+   {
+    "zh": "该部门以「能看清的边界才是好边界」为设计准则，保持克制的阴影与可读的层级，确保深浅主题、不同屏幕尺寸与减少动态效果模式下视觉一致；所有模型与动画均保留可复现的源文件与制作脚本。",
+    "en": "The team's design principle is that a boundary you can see clearly is a good boundary. It keeps shadows restrained and hierarchy readable across light and dark themes, different screen sizes, and reduced motion modes, and keeps reproducible source files and scripts for every model and animation."
+   }
+  ],
+  "MEIMAO-011": [
+   {
+    "zh": "测试部门负责 MEIMAO-A 全部产品的质量验证与风险控制，覆盖需求评审、用例设计、边界与回归验证、异常与长时运行测试。",
+    "en": "The quality department is responsible for verification and risk control across every Mei Mao A product, covering requirement review, test design, boundary and regression checks, and abnormal and long-running tests."
+   },
+   {
+    "zh": "测试工作以可复现的结果为标准：每个问题都必须附带明确的复现步骤、预期结果与实际结果；内部破坏性测试样本 FileProtectorGUI 仅作为测试方法与检测规则样本保留，不对外发布、不提供下载、不被执行。",
+    "en": "Its work is measured by reproducible results: every issue must include clear reproduction steps, expected results, and actual results. The internal destructive test sample, File Protector G U I, is kept only as a reference for test methods and detection rules; it is not released, not offered for download, and not executed."
+   }
+  ],
+  "MEIMAO-012": [
+   {
+    "zh": "宣发部门负责 MEIMAO-A 的对外沟通与信息发布，包括品牌叙述、版本说明、README 与交付文档、展示截图、发布节奏与对外声明。",
+    "en": "The communications department handles external communication and information release for Mei Mao A, including brand narrative, version notes, readme and delivery documents, showcase screenshots, release cadence, and public statements."
+   },
+   {
+    "zh": "该部门与程序、测试部门协同，确保对外描述与实际能力一致；所有正式发布均附带能力边界说明，不夸大、不隐瞒已知限制。",
+    "en": "It works with engineering and quality to keep public descriptions consistent with actual capabilities. Every official release includes a statement of boundaries: no exaggeration, and no hiding of known limitations."
+   }
+  ],
+  "MEIMAO-013": [
+   {
+    "zh": "MEIMAO-A 的伟大之处，不在于做了多少功能，而在于把四件 Windows 桌面工具磨成了能长期维护的样子：FolderGuard 守住文件夹的门，ShutdownTimer（时序）从定时关机长成系统工具箱，SysKit 把修电脑的小工具收进一个窗口，python-toolbox 用四个模块处理零碎小事。它们都不大，却各自解决了一个真实的问题，并且把边界写在说明里。",
+    "en": "The greatness of Mei Mao A is not how many features it ships, but how four Windows desktop tools were polished until they could be maintained for years. Folder Guard guards the door of a folder, Shutdown Timer grew from scheduled shutdown into a system toolbox, Sys Kit gathers repair tools into one window, and Python Toolbox handles small everyday tasks in four modules. None of them is large, yet each solves a real problem, and each states its limits openly."
+   },
+   {
+    "zh": "这些作品有一个共同点：先解决一个小问题，再把周边问题一并收进来，权限、恢复与失效后果分别处理。它们代表了 MEIMAO-A 对「伟大」的定义——不是喧哗，而是可靠地长期存在。",
+    "en": "They share one habit: solve one small problem first, then bring the surrounding problems in. Permissions, recovery, and failure consequences are handled separately. That is how Mei Mao A defines greatness: not noise, but being reliably there for a long time."
+   }
+  ],
+  "MEIMAO-014": [
+   {
+    "zh": "MEIMAOA 是 MEIMAO-A 的主要开发者，也是那个把工作台塞满的人。自 2026 年 2 月起，他的个人账户公开了十余个仓库，横跨 C#/.NET、Unity 与团结引擎、Python：游戏、启动器、系统工具与一次性实验并排摆放。FolderGuard 与 ShutdownTimer 的骨架出自他手，而一些原本只是玩票的实验，后来被正式收编进组织产品线。",
+    "en": "Mei Mao A is the lead developer of the organization, and the one who keeps the workbench full. Since February twenty twenty-six, his personal account has published more than ten repositories spanning C sharp and dot net, Unity and Tuanjie Engine, and Python: games, launchers, system tools, and one-off experiments side by side. He built the skeleton of Folder Guard and Shutdown Timer, and several experiments that began as side projects were later adopted into the official product line."
+   },
+   {
+    "zh": "他的伟大不是完美，而是持续施工：同一双手既能写安全工具的权限逻辑，也能在游戏里调贪吃蛇的手感。",
+    "en": "His greatness is not perfection but constant construction: the same hands that write the permission logic of a security tool also tune the feel of a snake game."
+   }
+  ],
+  "MEIMAO-015": [
+   {
+    "zh": "LUMU 于 2026 年 10 月加入，负责游戏与启动器方向。公开记录只有两条，但展开来相当热闹：SnakeLauncherWPF 是启动器，SnakeGame 用 Unity/团结引擎做出五种贪吃蛇模式，还塞进了明日方舟式的 3D 塔防；此外还有 Python 版多模式贪吃蛇与一个简易关机定时器。他的代码偏重可玩性与工程完整度，为组织主线的安全工具补上了轻松的一角。",
+    "en": "Lumu joined in October twenty twenty-six and works on games and launchers. There are only two public records, but they open into something lively: Snake Launcher W P F is a launcher, and Snake Game, built with Unity and Tuanjie Engine, offers five snake modes and even an Arknights style three D tower defense. There are also a multi-mode snake game in Python and a simple shutdown timer. His code favors playability and engineering completeness, adding a lighter corner to the organization's line of security tools."
+   },
+   {
+    "zh": "伟大不必总是严肃：有人守住文件夹，有人让贪吃蛇在塔防里再活一次。",
+    "en": "Greatness does not have to be serious: someone guards the folders, and someone lets the snake live again inside a tower defense."
+   }
+  ],
+  "MEIMAO-016": [
+   {
+    "zh": "伟大不是一个人的事。MEIMAO-A 负责命名与边界，MEIMAOA 负责把想法写成代码，LUMU 负责让作品好玩起来：FolderGuard 与 ShutdownTimer 通过守护进程联动，安全工具与游戏作品在同一张工作台上互为补集。合作现场里还有一份未竟清单：被四次否决的吉祥物、凌晨两点的「幽灵」、永远被推迟的 23:59 关机，以及作为反面教材保留的 FileProtectorGUI。",
+    "en": "Greatness is not a solo act. Mei Mao A keeps the naming and the boundaries, Mei Mao A the developer writes the ideas into code, and Lumu makes the works fun to use. Folder Guard and Shutdown Timer are linked through a daemon process, and security tools and games complement each other on the same workbench. There is also an unfinished list: a mascot rejected four times, the ghost at two in the morning, a shutdown at twenty-three fifty-nine that is always postponed, and File Protector G U I kept as a cautionary sample."
+   },
+   {
+    "zh": "把这些放在一起看，MEIMAO-A 的伟大清单其实很朴素：让工具可靠，让作品可玩，让每一项能力都知道自己的边界。",
+    "en": "Seen together, the great list of Mei Mao A is plain: make tools reliable, make works playable, and let every capability know its own boundaries."
+   }
+  ]
+ },
+ "denied": [
+  {
+   "zh": "访问被拒绝。该档案为限制级。",
+   "en": "Access denied. This archive is restricted."
+  },
+  {
+   "zh": "需要最高权限。",
+   "en": "Highest clearance is required."
+  }
+ ],
+ "kicked": [
+  {
+   "zh": "访问终止。管理员已终止你的访问。",
+   "en": "Access terminated. Your access has been terminated by the administrator."
+  },
+  {
+   "zh": "管理员恢复该设备后，访问即可继续。",
+   "en": "Access will resume once the administrator restores this device."
+  }
+ ],
+ "blacklisted": [
+  {
+   "zh": "无权访问。该设备已被管理员列入黑名单。",
+   "en": "No access. This device has been blacklisted by the administrator."
+  },
+  {
+   "zh": "请联系终端管理员恢复访问。",
+   "en": "Contact the terminal administrator to restore access."
+  }
+ ]
+}
